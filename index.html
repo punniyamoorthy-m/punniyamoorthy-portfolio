@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Punniya Moorthy — Portfolio</title>
+
+  <!-- Google Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#home" class="brand"><span class="brand__accent">Punniya</span> Moorthy</a>
+
+      <!-- Hamburger Icon for Mobile -->
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="nav" id="navbar">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link">Home</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#skills" class="nav__link">Skills</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="btn--icon" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- LEFT SOCIAL ICONS -->
+  <aside class="socials">
+    <a href="https://www.linkedin.com/in/punniyamoorthym" class="socials__link" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+    <a href="https://github.com/punniyamoorthy-m" class="socials__link" target="_blank"><i class="fab fa-github"></i></a>
+    <a href="punniyammorthym2002@gmail.com" class="socials__link" target="_blank"><i class="fa fa-envelope"></i></a>
+  </aside>
+
+  <!-- MAIN -->
+  <main>
+    <!-- HOME -->
+    <section id="home" class="hero container">
+      <div class="hero__content">
+        <h1>Hi, I'm <span class="accent">Punniya Moorthy</span></h1>
+        <h2>I'm a <span id="typing-text"></span><span class="cursor">|</span></h2>
+        <p>
+          I build interactive, scalable, and efficient web applications using modern tools.
+          My focus is on creating accessible and optimized experiences for all devices.
+        </p>
+        <a class="btn" href="#" target="_blank">Download Resume</a>
+        
+      </div>
+
+      <div class="hero__img">
+        <img src="img/profile.jpg" alt="Profile photo">
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about container">
+      <div class="about__photo">
+        <img src="img/profile.jpg" alt="About Photo">
+      </div>
+      <div class="about__content">
+        <h3>About Me</h3>
+        <p>
+          I'm a dedicated software developer passionate about crafting seamless user interfaces
+          and intelligent backend systems. I enjoy blending creativity with clean, structured code.
+        </p>
+        <p>
+          I specialize in <strong>Frontend Development</strong> using modern frameworks,
+          and I'm also skilled in <strong>Python, Data Analysis</strong>, and performance optimization.
+        </p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills container">
+      <h3>Skills</h3>
+      <div class="skills__grid">
+        <div class="card">
+          <h4>Languages</h4>
+          <p>Python, SQL, HTML, CSS, JavaScript (ES6+), TypeScript</p>
+        </div>
+        <div class="card">
+          <h4>Libraries & FrameWorks</h4>
+          <p>ReactJS, Tailwindcss, Bootstrap</p>
+        </div>
+        <div class="card">
+          <h4>Tools</h4>
+          <p>MySQL, Power BI, GitHub, VS Code</p>
+        </div>
+        <div class="card">
+          <h4>Concepts</h4>
+          <p>OOPs, DBMS, Data Structures, Web Development</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects container">
+      <h3>Projects</h3>
+      <div class="projects__grid">
+        <div class="project-card"><i class="fa fa-cart-shopping"></i><p>E-commerce Website</p></div>
+        <div class="project-card"><i class="fa fa-laptop-code"></i><p> E-learning Platform</p></div>
+        <div class="project-card"><i class="fa fa-graduation-cap"></i><p>EdTech Website</p></div>
+        <div class="project-card"><i class="fa fa-dumbbell"></i> <p>Gym Website</p></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact container">
+      <h3>Contact Me</h3>
+      <form id="contact-form">
+        <div class="form__row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="from_name" required />
+        </div>
+        <div class="form__row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="from_email" required />
+        </div>
+        <div class="form__row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+        <button id="submit-btn" class="btn" type="submit">Send Message</button>
+        <p id="form-status" class="form__status"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Punniya Moorthy — All rights reserved</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
